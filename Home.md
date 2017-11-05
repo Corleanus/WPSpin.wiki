@@ -1,3 +1,4 @@
 # **HOW TO USE:**
-python WPSpin.py XX:XX:XX -as in first 3 sets of symbols of routers BSSID
+run:
+~#: python WPSpin.py _**XX:XX:XX**_ (_first 3 sets of symbols of routers BSSID_)
 script will then give you routers pin ;)
